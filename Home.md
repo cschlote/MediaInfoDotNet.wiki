@@ -5,7 +5,7 @@ MediaInfo.NET provides a fast, easy-to-use .NET wrapper for MediaInfo.dll. It ab
  - Upstream https://code.google.com/p/mediainfo-dot-net/
  - Upstream http://mediainfo.sourceforge.net/
  - Compiled as AnyCPU, Debug, including Symbols and Source
- - Includes copies of MediaInfo.dll 7.79 for both x86 and x64. 
+ - Includes copies of MediaInfo.dll 0.7.89 for both x86 and x64. 
  - Includes linux and Mac dllmap config
  - Includes code to preload unmanaged DLL, which matches bitness
 
